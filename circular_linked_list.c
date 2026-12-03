@@ -8,9 +8,8 @@ struct Node {
 
 
 int main() {
-    
+
   struct Node *head;
-  
 
   struct Node *first = malloc(sizeof(struct Node));
 
