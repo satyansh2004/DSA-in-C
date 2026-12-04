@@ -31,6 +31,6 @@ int findMaxSum(int arr[], int size) {
 }
 
 void main() {
-  int arr[] = {5, 3, 4, 11, 2}, size = sizeof(arr) / sizeof(int);
+  int arr[] = {6, 7, 1, 3, 8, 2, 4}, size = sizeof(arr) / sizeof(int);
   printf("Max: %d", findMaxSum(arr, size));
 }
